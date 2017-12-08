@@ -4,7 +4,7 @@
 
 First
 
-Download the files from repository. After you've been donwload those files, import them to the selected integrated development environment. I used Eclipse Oxygen to this project and i recommend the same for you to avoid errors. I also used Java SE 9, but my application should work with lover Java versions aswell. If not, recommended to update you Java version.
+Download the files/folders from repository (remember to download ATM.sqlite). After you've been donwload those files, import them to the selected integrated development environment. I used Eclipse Oxygen to this project and i recommend the same for you to avoid errors. I also used Java SE 9, but my application should work with lover Java versions aswell. If not, recommended to update you Java version.
 
 Second
 
